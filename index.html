@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Andreas Adii</title>
+  <meta name="description" content="Portofolio Andreas Adii, Frontend Web Developer (Beginner) dari Jayapura, Papua.">
+  <!-- Ikon media sosial (butuh internet) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a href="index.html" class="logo">Andreas<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+<section id="home" class="hero container">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Hallo, saya</p>
+        <h1>Andreas Adii</h1>
+        <h2>Frontend Web Developer (Beginner)</h2>
+        <p>Mahasiswa Sistem Informasi, Universitas Cenderawasih (UNCEN).<br>Jayapura, Papua, Indonesia.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="https://wa.me/6282321345678" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat WhatsApp
+          </a>
+          <a class="btn" href="mailto:ogrgil03@gmail.com">Kirim Email</a>
+          <a class="btn" href="CV-Andreas-Adii.pdf" download="CV-Andreas-Adii.pdf" target="_blank">Download CV</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.facebook.com/share/1EGEYHDk89/" target="_blank" rel="noopener">
+            <i class="fa-brands fa-facebook" aria-hidden="true"></i> Facebook</a>
+          <a href="https://www.instagram.com/apogoym?dmpr=OTRiaTFnZDN4N2tp" target="_blank" rel="noopener">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a>
+          <a href="#" class="github-link">
+            <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+      </div>
+      <div class="photo reveal">
+        <!-- Ganti foto: simpan fotomu sebagai foto-andreas.jpg -->
+        <img id="fotoProfil" src="foto-andreas.jpg" alt="Foto profil Andreas Adii"
+             onerror="this.onerror=null;this.src='foto-default.svg';">
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="title reveal">Selamat Datang</h2>
+      <p class="intro reveal">Terima kasih sudah berkunjung. Website ini adalah ruang saya untuk memperkenalkan diri, mencatat proses belajar, dan menampilkan karya yang saya bangun sedikit demi sedikit. Silakan jelajahi setiap halamannya.</p>
+      <div class="grid">
+        <a class="card link-card reveal" href="about.html"><h3>Kenali Saya</h3><p>Cerita, tujuan, dan semangat saya dalam belajar teknologi.</p></a>
+        <a class="card link-card reveal" href="skills.html"><h3>Keahlian Saya</h3><p>Tiga dasar web yang sedang saya kembangkan beserta maknanya.</p></a>
+        <a class="card link-card reveal" href="projects.html"><h3>Karya Saya</h3><p>Proyek yang menjadi bukti dari proses belajar.</p></a>
+        <a class="card link-card reveal" href="contact.html"><h3>Hubungi Saya</h3><p>Mari berkenalan, berdiskusi, atau bekerja sama.</p></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">&copy; 2026 Andreas Adii. All Rights Reserved.</footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

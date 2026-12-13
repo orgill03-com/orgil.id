@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Andreas Adii</title>
+  <meta name="description" content="Portofolio Andreas Adii, Frontend Web Developer (Beginner) dari Jayapura, Papua.">
+  <!-- Ikon media sosial (butuh internet) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a href="index.html" class="logo">Andreas<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h1 class="title reveal">Contact Me</h1>
+      <p class="intro reveal">Punya pertanyaan, ide, atau ajakan belajar bersama? Saya senang mendengarnya. Pilih cara yang paling nyaman untuk menghubungi saya.</p>
+      <div class="contact">
+        <ul class="card contact-info reveal">
+          <li><strong>Email</strong><a href="mailto:ogrgil03@gmail.com">ogrgil03@gmail.com</a></li>
+          <li><strong>WhatsApp</strong><a href="https://wa.me/6282321345678" target="_blank" rel="noopener">082321345678</a></li>
+          <li><strong>Facebook</strong><a href="https://www.facebook.com/share/1EGEYHDk89/" target="_blank" rel="noopener">Profil Facebook</a></li>
+          <li><strong>Instagram</strong><a href="https://www.instagram.com/apogoym?dmpr=OTRiaTFnZDN4N2tp" target="_blank" rel="noopener">@apogoym</a></li>
+          <li><strong>GitHub</strong><a href="#" class="github-link">GitHub</a></li>
+        </ul>
+        <form class="card reveal" id="contactForm">
+          <label for="nama">Nama</label>
+          <input id="nama" type="text" required>
+          <label for="email">Email</label>
+          <input id="email" type="email" required>
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" rows="5" required></textarea>
+          <div class="buttons">
+            <button type="submit" class="btn btn-primary" value="wa">Kirim via WhatsApp</button>
+            <button type="submit" class="btn" value="email">Kirim via Email</button>
+          </div>
+        </form>
+      </div>
+    
+    </section>
+  </main>
+
+  <footer class="footer">&copy; 2026 Andreas Adii. All Rights Reserved.</footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

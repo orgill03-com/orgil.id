@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Andreas Adii</title>
+  <meta name="description" content="Portofolio Andreas Adii, Frontend Web Developer (Beginner) dari Jayapura, Papua.">
+  <!-- Ikon media sosial (butuh internet) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a href="index.html" class="logo">Andreas<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html" class="active" aria-current="page">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h1 class="title reveal">Skills</h1>
+      <p class="intro reveal">Tiga bahasa dasar web. Ibarat membangun rumah: HTML adalah rangkanya, CSS adalah cat dan penataannya, JavaScript adalah listrik yang membuatnya bekerja.</p>
+      <article class="card skill reveal">
+        <img src="skill-html.svg" alt="Ilustrasi HTML">
+        <div>
+          <h2>HTML: Kerangka Halaman</h2>
+          <p>HTML (HyperText Markup Language) menyusun isi halaman: judul, paragraf, gambar, tautan, tombol, dan formulir.</p>
+          <h3>Maknanya</h3><p>Fondasi yang kuat menentukan hasil akhir. HTML mengajarkan saya berpikir teratur sebelum menghias.</p>
+          <h3>Contoh di website ini</h3><p>Menu navigasi, teks perkenalan, dan formulir kontak.</p>
+        </div>
+      </article>
+      <article class="card skill reveal">
+        <img src="skill-css.svg" alt="Ilustrasi CSS">
+        <div>
+          <h2>CSS: Wajah Halaman</h2>
+          <p>CSS (Cascading Style Sheets) mengatur warna, huruf, jarak, tata letak, animasi, dan penyesuaian ke layar HP.</p>
+          <h3>Maknanya</h3><p>Tampilan yang nyaman dibaca adalah bentuk menghargai pengunjung. CSS memberi ruang bagi kreativitas.</p>
+          <h3>Contoh di website ini</h3><p>Latar hitam bergaris, warna judul, dan susunan yang responsif.</p>
+        </div>
+      </article>
+      <article class="card skill reveal">
+        <img src="skill-js.svg" alt="Ilustrasi JavaScript">
+        <div>
+          <h2>JavaScript: Nyawa Halaman</h2>
+          <p>JavaScript adalah bahasa pemrograman yang membuat halaman bereaksi terhadap tindakan pengunjung.</p>
+          <h3>Maknanya</h3><p>Teknologi menjadi berarti ketika bisa berinteraksi. JavaScript melatih logika dan cara memecahkan masalah.</p>
+          <h3>Contoh di website ini</h3><p>Menu di HP, daftar proyek, dan pengiriman pesan ke WhatsApp.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">&copy; 2026 Andreas Adii. All Rights Reserved.</footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

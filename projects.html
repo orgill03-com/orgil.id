@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Andreas Adii</title>
+  <meta name="description" content="Portofolio Andreas Adii, Frontend Web Developer (Beginner) dari Jayapura, Papua.">
+  <!-- Ikon media sosial (butuh internet) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a href="index.html" class="logo">Andreas<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h1 class="title reveal">Projects</h1>
+      <p class="intro reveal">Setiap proyek adalah catatan perjalanan: ada ide, percobaan, perbaikan, dan pelajaran baru.</p>
+      <div class="grid" id="projectList"></div>
+      <div class="card reveal space">
+        <h2>Tentang Website Portofolio Ini</h2>
+        <p>Website ini dibuat sebagai identitas digital saya. Di dalamnya ada halaman perkenalan, keahlian, proyek, dan kontak yang dapat dibuka dari laptop maupun HP.</p>
+        <h3>Nilai yang ingin dibawa</h3>
+        <p>Sederhana digunakan, jelas dibaca, dan terus bertumbuh seiring bertambahnya kemampuan saya.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">&copy; 2026 Andreas Adii. All Rights Reserved.</footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
